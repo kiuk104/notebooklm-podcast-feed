@@ -9,8 +9,8 @@
   "episodes": [
     {
       "filename": "20261130__Fokus-Deutsch__16c29063__단어편-Tagesspiegel-Checkpoint.mp3",
-      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-2aab94a40efe-4bc58a7a.mp3",
-      "size": 12182016,
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-2aab94a40efe-4bc58a7a-n16.mp3",
+      "size": 12182444,
       "mime": "audio/mpeg",
       "pubDate": "2026-11-30T08:13:38+00:00",
       "label": "Fokus Deutsch",
@@ -28,7 +28,9 @@
           "type": "application/x-subrip"
         }
       ],
-      "lang": "de"
+      "lang": "de",
+      "loudness": "-16LUFS",
+      "loudness_from": "-20.4LUFS"
     },
     {
       "filename": "20261130__Fokus-Deutsch__71409beb__요약편-Tagesspiegel-Checkpoint.mp3",
