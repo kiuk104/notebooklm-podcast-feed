@@ -8,6 +8,25 @@
   },
   "episodes": [
     {
+      "filename": "20261130__Fokus-Deutsch__5e599fe0__-문서가-공개되었습니다.mp3",
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-9594a2c531df-b542352e.mp3",
+      "size": 6496128,
+      "mime": "audio/mpeg",
+      "pubDate": "2026-11-30T08:40:12+00:00",
+      "label": "Fokus 한국어",
+      "title": "📖 🧵 문서가 공개되었습니다.",
+      "display_title": "📖 🧵 문서가 공개되었습니다.",
+      "description": "🚨 문서가 공개되었습니다. 2년 전 2027년 AGI를 내다봤던 레오폴드 아셴브레너가 이번엔 AI가 AI를 개선하는 재귀적 자기개선이 시작되고 있다고 적었습니다. 1억 달러로 시작한 그의 펀드는 2년 만에 누적 수익률 477%를 기록했는데요. 167쪽짜리 투자자 서한에 담긴 2027년 시나리오와 그 근거가 된 연구소 내부 숫자를 정리했습니다 🧵\n레오폴드 아셴브레너가 운용하는 헤지펀드 시추에이셔널 어웨어네스가 투자자에게 보낸 3분기 서한이 커뮤니티에 공개됐습니다. 11월 24일자로 작성된 167쪽 분량의 다섯 번째 서한인데요. 아셴브…\n\nhttps://www.threads.com/@choi.openai/post/DgSXaiKjzra",
+      "duration": "00:13:32",
+      "transcripts": [
+        {
+          "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-9594a2c531df-55c33296.txt",
+          "type": "text/plain"
+        }
+      ],
+      "lang": "ko"
+    },
+    {
       "filename": "20261126__Fokus-Deutsch__5cc1df8f__단어편-Wo-ist-Elif-Eralp-Die-Berliner-Linke.mp3",
       "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-df088177488b-ab1c7a1d.mp3",
       "size": 5328384,
