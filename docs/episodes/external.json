@@ -8,6 +8,25 @@
   },
   "episodes": [
     {
+      "filename": "20261201__Fokus-Deutsch__77fd75f3__AI와-인류의-미래-언어-해킹과-문명의-재구성.mp3",
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-9d32ca2cabc4-cc316e73.mp3",
+      "size": 7670016,
+      "mime": "audio/mpeg",
+      "pubDate": "2026-12-01T07:44:22+00:00",
+      "label": "Fokus 한국어",
+      "title": "📖 AI와 인류의 미래: 언어 해킹과 문명의 재구성",
+      "display_title": "📖 AI와 인류의 미래: 언어 해킹과 문명의 재구성",
+      "description": "소개\n만약 SF 영화처럼 킬러 로봇이 거리로 쏟아져 나오는 대신, 우리가 매일 나누는 '말'과 '글'을 통해 인류 문명이 조용히 해킹당하고 있다면 어떨까요? 역사학자 유발 하라리(Yuval Noah Harari) 교수는 AI가 인류를 위협하는 진짜 방식은 물리적 파괴가 아닌, 인간 사회의 뿌리인\n언어와 문화의 주도권 상실\n이라고 경고합니다.\n이 레슨을 통해 우리는 인공지능이 인간 문명의 작동 원리를 어떻게 재구성하고 있는지 파헤치고, 다가올 위험에 맞서 문명을 지키기 위한 현실적인 규제 방안을 탐구할 것입니다.\n**SF 영화의 고정…\n\nhttps://notebook.google.com/notebook/1416f79d-ca32-41e1-bed9-463c05f5fb78/artifact/a8696bb0-880f-4b0a-a0dd-189497973a30",
+      "duration": "00:15:59",
+      "transcripts": [
+        {
+          "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-9d32ca2cabc4-c3164a07.txt",
+          "type": "text/plain"
+        }
+      ],
+      "lang": "ko"
+    },
+    {
       "filename": "20261201__Fokus-Deutsch__ec4fc019__AI와-인류의-미래-언어-해킹과-문명의-재구성.mp3",
       "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-98b709735671-37b1b4f6.mp3",
       "size": 6103680,
