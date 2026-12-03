@@ -2,6 +2,9 @@ name: Build podcast feed
 
 on:
   push:
+    # main 에 올라온 것만. 다른 브랜치(PR 등)에 push 해도 돌면 같은 concurrency 그룹이라
+    # main 에서 기다리던 피드 만들기가 취소되고, 그 브랜치에 피드 커밋이 생김.
+    branches: [main]
     paths:
       - 'docs/episodes/**'
       - 'docs/podcast.json'
