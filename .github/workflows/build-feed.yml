@@ -2,6 +2,9 @@ name: Build podcast feed
 
 on:
   push:
+    # main 에 올라온 것만. 다른 브랜치(PR 등)에 push 해도 돌면 같은 concurrency 그룹이라
+    # main 에서 기다리던 피드 만들기가 취소되고, 그 브랜치에 피드 커밋이 생김.
+    branches: [main]
     paths:
       - 'docs/episodes/**'
       - 'docs/podcast.json'
@@ -20,6 +23,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # BASE_URL 은 job 전체에 둠: 'Commit if changed' 의 재시도(push 가 밀렸을 때)도 build_feed.py 를 다시 돌리는데,
+    # 예전에는 'Build feed.xml' 단계에만 있어서 재시도가 늘 "baseUrl not set" 으로 실패했음 (2026-11-30, 12-01).
+    env:
+      BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
     steps:
       - uses: actions/checkout@v4
 
@@ -50,8 +57,6 @@ jobs:
         run: python scripts/transcode.py
 
       - name: Build feed.xml
-        env:
-          BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: python scripts/build_feed.py
 
       # 익스텐션의 ghPut 이 짧은 간격으로 여러 episode 를 push 하면 첫 workflow
