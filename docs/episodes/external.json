@@ -8,6 +8,29 @@
   },
   "episodes": [
     {
+      "filename": "20261126__Fokus-Deutsch__c8c4e0f1__요약편-Wo-ist-Elif-Eralp-Die-Berliner-Linke.mp3",
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-52d8e50adb8d-e647f461.mp3",
+      "size": 1127808,
+      "mime": "audio/mpeg",
+      "pubDate": "2026-12-07T14:35:27+00:00",
+      "label": "Fokus Deutsch",
+      "title": "요약편 · Wo ist Elif Eralp?: Die Berliner Linke versteckt ihre Spitzenfrau",
+      "display_title": "요약편 · Wo ist Elif Eralp?: Die Berliner Linke versteckt ihre Spitzenfrau",
+      "description": "베를린 좌파당의 유력 시장 후보 엘리프 에랄프가 당내 위기와 의혹 속에서 언론 접촉을 피하고 있는 가운데, 그녀의 위기 대응 방식을 둘러싼 당 안팎의 우려와 평가를 짚어봅니다.\n\n화요일 저녁 베를린 좌파당이 논란의 중심에 선 바네사 엠데 의원을 제명하며 중대한 고비를 맞았지만, 당의 유력 시장 후보이자 공동 원내대표인 엘리프 에랄프는 기자들 앞에 서지 않았습니다. 불과 두 달 전 선거운동 당시 전면에 나섰던 에랄프는 중요한 기자회견 자리를 동료들에게 맡긴 채 서둘러 계단으로 빠져나갔습니다. 몇 주 뒤 베를린 시장에 도전하려는 핵심 인물이 정작 당의 위기 국면마다 스스로 모습을 감추고 있습니다.\n\n좌파당 내부에서는 에랄프가 부정적인 여론을 불러온 의원 제명 문제에 얽히지 않으려는 전략적인 계산을 하고 있다고 바라봅니다. 당에 사무총장 직책이 없다 보니 공동 원내대표 토비아스 슐체와 주당 공동대표 케르스틴 볼터 등이 궂은 해명과 발표를 대신 떠맡고 있습니다. 에랄프 측 인사들은 그녀가 겉으로만 물러나 있을 뿐 막후에서 적극적으로 절차를 주도했다고 변호하지만 이를 외부에서 확인하기는 어렵습니다.\n\n에랄프의 잠적은 독일 시사주간지 슈피겔이 그녀와의 인터뷰 승인 과정을 보도한 시점과도 맞물려 있습니다. 슈피겔은 에랄프와 그녀의 가족이 팔레스타인 활동가이자 하마스 동조자인 이브라힘 이브라힘을 두려워하고 있다고 전했고, 이는 좌파당과 에랄프의 국정 운영 능력에 대한 전국적인 논란을 불렀습니다. 이 사건을 계기로 지도부 전체가 외부 압박에 맞서 웅크렸고, 상황이 다소 진정된 뒤에도 에랄프는 언론 노출을 크게 꺼리고 있습니다.\n\n현재 에랄프는 슈피겔 보도 이후 인터뷰를 완전히 중단했고 현장에서도 취재진을 노골적으로 피하고 있습니다. 당 안팎에서는 정부 출범 전부터 비판의 바람을 피해 잠적하는 태도를 보인다면 실제 베를린 시장직을 맡았을 때 버텨내기 힘들 것이라는 우려가 나옵니다. 일부 당원들은 새 연립정부의 공식 업무가 아직 시작되지도 않았는데 지도부가 벌써 극도로 지쳐 보인다며 회의적인 시선을 보내고 있습니다.",
+      "duration": "00:02:21",
+      "transcripts": [
+        {
+          "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-52d8e50adb8d-9710f374.vtt",
+          "type": "text/vtt"
+        },
+        {
+          "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-52d8e50adb8d-f620f85d.srt",
+          "type": "application/x-subrip"
+        }
+      ],
+      "lang": "de"
+    },
+    {
       "filename": "20261120__Fokus-Deutsch__dc2e3266__문장편-80-Jahre-nach-ihrer-Gruendung-Schoen.mp3",
       "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-56b6117eeba3-9749a086-n16.mp3",
       "size": 35409260,
