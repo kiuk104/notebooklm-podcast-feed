@@ -8,6 +8,25 @@
   },
   "episodes": [
     {
+      "filename": "20261210__Fokus-Deutsch__eb353138__Another-step-toward-a-changed-Europe.mp3",
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-da629776173f-ea17f58a.mp3",
+      "size": 5043648,
+      "mime": "audio/mpeg",
+      "pubDate": "2026-12-10T08:35:24+00:00",
+      "label": "Fokus English",
+      "title": "📖 Another step toward a changed Europe?",
+      "display_title": "📖 Another step toward a changed Europe?",
+      "description": "Good morning, world. For the first time since the death of General Franco in 1975, a far-right party could join the Spanish government. Many in Europe are taking this election as a sign that governments across the continent are poised for a swing to the right. The next big test will be France next s…\n\nhttps://messaging-custom-newsletters.nytimes.com/dynamic/render?campaign_id=346&emc=edit_wor_20261130&first_send=0&instance_id=185945&isViewInBrowser=true&nl=the-world&paid_regi=1&productCode=WOR&regi_id=66473459&segment_id=230481&sendId=230481&uri=nyt://newsletter/6e808dfe-df94-532c-901d-5b894be1f963&user_id=cd52092e4428245f3dc86aa14b95f56b",
+      "duration": "00:10:30",
+      "transcripts": [
+        {
+          "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-da629776173f-24daea89.txt",
+          "type": "text/plain"
+        }
+      ],
+      "lang": "en"
+    },
+    {
       "filename": "20261210__Fokus-Deutsch__d1e16b3a__일이-사라진-세상-AI가-노동을-대신하는-삶은-낙원일까-지옥일까.mp3",
       "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-7cfe83a73a92-5538911d.mp3",
       "size": 9556800,
