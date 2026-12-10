@@ -8,6 +8,25 @@
   },
   "episodes": [
     {
+      "filename": "20261210__Fokus-Deutsch__d1e16b3a__일이-사라진-세상-AI가-노동을-대신하는-삶은-낙원일까-지옥일까.mp3",
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-7cfe83a73a92-5538911d.mp3",
+      "size": 9556800,
+      "mime": "audio/mpeg",
+      "pubDate": "2026-12-10T08:30:46+00:00",
+      "label": "Fokus 한국어",
+      "title": "📖 일이 사라진 세상 : AI가 노동을 대신하는 삶은 낙원일까, 지옥일까",
+      "display_title": "📖 일이 사라진 세상 : AI가 노동을 대신하는 삶은 낙원일까, 지옥일까",
+      "description": "롱블랙 프렌즈 B\n얼마 전 ‘내 직업의 수명을 계산하는 사이트’가 화제였습니다. AI가 대체하기까지 남은 연수를 보여줬죠. 프롬프트 엔지니어는 5개월, 운동선수는 30년 6개월이 남았다는 식으로요.\n근거 있는 계산은 아니겠지만, 확실한 건 누구나 ‘내 일의 미래’를 진지하게 고민하기 시작했단 겁니다. 오늘 제가 띄우려는 질문도 같습니다. AI가 노동을 대체한다면, 우린 ‘남은 시간’을 어떻게 살게 될까요.\n화창한 평일 낮에 산책하고, 미뤄둔 여행을 떠나는 삶. 상상만으로도 설렙니다. 그런데 그런 하루가 몇 년씩 이어진다면 어떨까요.…\n\nhttps://longblack.co/note/2133",
+      "duration": "00:19:55",
+      "transcripts": [
+        {
+          "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-7cfe83a73a92-34dd0c8f.txt",
+          "type": "text/plain"
+        }
+      ],
+      "lang": "ko"
+    },
+    {
       "filename": "20261126__Fokus-Deutsch__ae7af43e__문장편-Wo-ist-Elif-Eralp-Die-Berliner-Linke.mp3",
       "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-5d9742434009-5ca1bcb6-n16.mp3",
       "size": 14506796,
