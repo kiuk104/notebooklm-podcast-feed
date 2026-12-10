@@ -15,6 +15,20 @@
     <itunes:category text="Education"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>📖 일이 사라진 세상 : AI가 노동을 대신하는 삶은 낙원일까, 지옥일까</title>
+      <description>롱블랙 프렌즈 B
+얼마 전 ‘내 직업의 수명을 계산하는 사이트’가 화제였습니다. AI가 대체하기까지 남은 연수를 보여줬죠. 프롬프트 엔지니어는 5개월, 운동선수는 30년 6개월이 남았다는 식으로요.
+근거 있는 계산은 아니겠지만, 확실한 건 누구나 ‘내 일의 미래’를 진지하게 고민하기 시작했단 겁니다. 오늘 제가 띄우려는 질문도 같습니다. AI가 노동을 대체한다면, 우린 ‘남은 시간’을 어떻게 살게 될까요.
+화창한 평일 낮에 산책하고, 미뤄둔 여행을 떠나는 삶. 상상만으로도 설렙니다. 그런데 그런 하루가 몇 년씩 이어진다면 어떨까요.…
+
+https://longblack.co/note/2133</description>
+      <pubDate>Thu, 10 Dec 2026 08:30:46 GMT</pubDate>
+      <enclosure url="https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-7cfe83a73a92-5538911d.mp3" length="9556800" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261210__Fokus-Deutsch__d1e16b3a__일이-사라진-세상-AI가-노동을-대신하는-삶은-낙원일까-지옥일까.mp3</guid>
+      <itunes:duration>00:19:55</itunes:duration>
+      <podcast:transcript url="https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-7cfe83a73a92-34dd0c8f.txt" type="text/plain" language="ko"/>
+    </item>
+    <item>
       <title>📖 AI와 인류의 미래: 언어 해킹과 문명의 재구성</title>
       <description>소개
 만약 SF 영화처럼 킬러 로봇이 거리로 쏟아져 나오는 대신, 우리가 매일 나누는 '말'과 '글'을 통해 인류 문명이 조용히 해킹당하고 있다면 어떨까요? 역사학자 유발 하라리(Yuval Noah Harari) 교수는 AI가 인류를 위협하는 진짜 방식은 물리적 파괴가 아닌, 인간 사회의 뿌리인
