@@ -8,6 +8,25 @@
   },
   "episodes": [
     {
+      "filename": "20261211__Fokus-Deutsch__ea96c670__Israels-Eisenkot-Faces-Battle-in-Vote-to.mp3",
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-b19058357e7c-c97a1cad.mp3",
+      "size": 2982144,
+      "mime": "audio/mpeg",
+      "pubDate": "2026-12-11T08:13:31+00:00",
+      "label": "Fokus English",
+      "title": "📖 Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+      "display_title": "📖 Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+      "description": "Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition.\nListen\n· 5:56 min\nDec. 7, 2026\nThe Israeli center-right opposition leader, Gadi Eisenkot, was battling on Monday to deliver on his pledge to form a …\n\nhttps://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+      "duration": "00:06:13",
+      "transcripts": [
+        {
+          "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-b19058357e7c-47dc9659.txt",
+          "type": "text/plain"
+        }
+      ],
+      "lang": "en"
+    },
+    {
       "filename": "20261210__Fokus-Deutsch__60b468c8__AI시대-잠이-부족한-사람은-일자리를-잃을-수-있다.mp3",
       "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-49a6dfed0444-1e636029.mp3",
       "size": 9419904,
