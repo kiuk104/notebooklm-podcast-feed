@@ -9,8 +9,8 @@
   "episodes": [
     {
       "filename": "20261211__Fokus-Deutsch__ea96c670__Israels-Eisenkot-Faces-Battle-in-Vote-to.mp3",
-      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-b19058357e7c-c97a1cad.mp3",
-      "size": 2982144,
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-b19058357e7c-c97a1cad-n16.mp3",
+      "size": 2982572,
       "mime": "audio/mpeg",
       "pubDate": "2026-12-11T08:13:31+00:00",
       "label": "Fokus English",
@@ -24,7 +24,9 @@
           "type": "text/plain"
         }
       ],
-      "lang": "en"
+      "lang": "en",
+      "loudness": "-16LUFS",
+      "loudness_from": "-19.6LUFS"
     },
     {
       "filename": "20261210__Fokus-Deutsch__60b468c8__AI시대-잠이-부족한-사람은-일자리를-잃을-수-있다.mp3",
