@@ -8,6 +8,29 @@
   },
   "episodes": [
     {
+      "filename": "20261211__Fokus-Deutsch__c9be2c22__요약편-Die-Lage-am-Morgen.mp3",
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-110285d8ba21-923a9841.mp3",
+      "size": 1042560,
+      "mime": "audio/mpeg",
+      "pubDate": "2026-12-18T05:30:58+00:00",
+      "label": "Fokus Deutsch",
+      "title": "요약편 · Die Lage am Morgen",
+      "display_title": "요약편 · Die Lage am Morgen",
+      "description": "독일 작센안할트주의 극우 정권 고립 움직임과 '방화벽' 논란부터 중국 수출 의혹에 휩싸인 엔비디아 청문회까지, 밤사이 전해진 세계 주요 소식을 전해드립니다.\n\n어제 열린 각 주 총리 회담에서 다른 주정부들은 독일을 위한 대안 소속의 울리히 지크문트 작센안할트 주총리와 협력하지 않겠다는 뜻을 분명히 했습니다. 소수 정부를 이끄는 지크문트 총리의 공약은 상당 부분 주정부 권한 밖이지만, 나치 시기 중심에서 벗어난 역사 교육 개편이나 추방 집행 확대 등은 빠르게 추진될 수 있습니다. 하지만 이러한 정책에는 많은 비용이 들며, 새 예산안을 마련하려면 주의회 과반의 동의가 필요합니다.\n\n작센안할트주의 새 경제재무장관으로 임명된 페터 쿠르트는 과거 기독교민주연합 출신이지만 극우 단체를 재정적으로 지원한 사실이 드러났던 인물입니다. 쿠르트 장관은 취임하자마자 우선 주정부 예산 집행 동결을 선언했습니다.\n\n엔비디아의 젠슨 황 최고경영자는 지난주 미국 상원 위원회에 출석해 기억나지 않는다는 답변으로 일관하며 논란을 빚었습니다. 그는 수출 금지 조치에도 불구하고 고성능 칩이 중국으로 넘어갔는지에 대해 확답을 피했으나, 슈피겔이 입수한 내부 자료는 중국 기관들에서 엔비디아 칩이 이미 널리 쓰이고 있음을 보여 주었습니다.\n\n비스바덴의 독일어협회는 한 해의 정치와 사회를 대변하는 2026년 올해의 낱말을 발표합니다. 지난 선정 단어들에 이어 이번에는 극우 세력과의 연대를 차단하는 선을 뜻하는 방화벽, 독일어로 브란트마우어가 가장 유력하게 점쳐지고 있습니다.\n\n밤사이 들어온 주요 소식으로는 도널드 트럼프 미국 대통령이 자신이 지명했던 케빈 워시 연방준비제도 의장의 금리 정책을 강하게 비판했다는 내용이 있습니다. 아울러 프랑스 법원은 마린 르펜에 대한 판결을 3월에 검토할 계획이며, 유명 곡 아메리칸 파이를 부른 미국의 가수 돈 매클린은 81세를 일기로 세상을 떠났습니다.",
+      "duration": "00:02:10",
+      "transcripts": [
+        {
+          "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-110285d8ba21-10d78cdb.vtt",
+          "type": "text/vtt"
+        },
+        {
+          "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-110285d8ba21-b04999cd.srt",
+          "type": "application/x-subrip"
+        }
+      ],
+      "lang": "de"
+    },
+    {
       "filename": "20261211__Fokus-Deutsch__ea96c670__Israels-Eisenkot-Faces-Battle-in-Vote-to.mp3",
       "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-b19058357e7c-c97a1cad-n16.mp3",
       "size": 2982572,
