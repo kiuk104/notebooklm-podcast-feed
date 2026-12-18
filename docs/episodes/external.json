@@ -9,8 +9,8 @@
   "episodes": [
     {
       "filename": "20261211__Fokus-Deutsch__60cbbda4__문장편-Die-Lage-am-Morgen.mp3",
-      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-60ad93662a0b-7bbefa66.mp3",
-      "size": 14662848,
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-60ad93662a0b-7bbefa66-n16.mp3",
+      "size": 14663276,
       "mime": "audio/mpeg",
       "pubDate": "2026-12-18T05:35:03+00:00",
       "label": "Fokus Deutsch",
@@ -28,12 +28,14 @@
           "type": "application/x-subrip"
         }
       ],
-      "lang": "de"
+      "lang": "de",
+      "loudness": "-16LUFS",
+      "loudness_from": "-20.5LUFS"
     },
     {
       "filename": "20261211__Fokus-Deutsch__da27647b__단어편-Die-Lage-am-Morgen.mp3",
-      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-b6637f17765d-4fb7f0c4.mp3",
-      "size": 4993344,
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-b6637f17765d-4fb7f0c4-n16.mp3",
+      "size": 4993772,
       "mime": "audio/mpeg",
       "pubDate": "2026-12-18T05:32:22+00:00",
       "label": "Fokus Deutsch",
@@ -51,12 +53,14 @@
           "type": "application/x-subrip"
         }
       ],
-      "lang": "de"
+      "lang": "de",
+      "loudness": "-16LUFS",
+      "loudness_from": "-20.5LUFS"
     },
     {
       "filename": "20261210__Fokus-Deutsch__a9bba3b1__문장편-So-blickt-Berlin-nach-Sachsen-Anhalt.mp3",
-      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-be6664f4e43b-be85bc7e.mp3",
-      "size": 15108480,
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-be6664f4e43b-be85bc7e-n16.mp3",
+      "size": 15108908,
       "mime": "audio/mpeg",
       "pubDate": "2026-12-18T05:31:14+00:00",
       "label": "Fokus Deutsch",
@@ -74,12 +78,14 @@
           "type": "application/x-subrip"
         }
       ],
-      "lang": "de"
+      "lang": "de",
+      "loudness": "-16LUFS",
+      "loudness_from": "-20.5LUFS"
     },
     {
       "filename": "20261211__Fokus-Deutsch__c9be2c22__요약편-Die-Lage-am-Morgen.mp3",
-      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-110285d8ba21-923a9841.mp3",
-      "size": 1042560,
+      "url": "https://github.com/kiuk104/notebooklm-podcast-feed/releases/download/fokus-deutsch-audio/fokus-110285d8ba21-923a9841-n16.mp3",
+      "size": 1042988,
       "mime": "audio/mpeg",
       "pubDate": "2026-12-18T05:30:58+00:00",
       "label": "Fokus Deutsch",
@@ -97,7 +103,9 @@
           "type": "application/x-subrip"
         }
       ],
-      "lang": "de"
+      "lang": "de",
+      "loudness": "-16LUFS",
+      "loudness_from": "-20.5LUFS"
     },
     {
       "filename": "20261211__Fokus-Deutsch__ea96c670__Israels-Eisenkot-Faces-Battle-in-Vote-to.mp3",
